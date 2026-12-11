@@ -1,7 +1,7 @@
 # Site settings. GitHub Pages builds this site with Jekyll automatically.
-title: Jody's Corner
+title: kestrxl
 tagline: Tools, tips and references for accessible computing
-footer: Jody's Corner. Tools listed here are ones I've found useful; I don't own or endorse them.
+footer: Tools listed here are ones I've found useful; I don't own or endorse them.
 
 # Every .html or .md page in the main folder uses the shared layout,
 # so a new page only needs a front-matter header (see README).
@@ -12,6 +12,7 @@ defaults:
       layout: default
 
 exclude:
+  - presentations/README.md
   - README.md
 
 # Repositories to leave off the "My Projects" page, e.g. [old-test, scratch]

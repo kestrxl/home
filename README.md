@@ -1,4 +1,4 @@
-# Jody's Corner
+# kestrxl
 
 Personal reference site, built by GitHub Pages with Jekyll. No build step on your side: push, and GitHub rebuilds the site.
 
