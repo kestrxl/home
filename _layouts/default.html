@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" type="image/png" href="{{ '/media/favicon.png' | relative_url }}">
+    <title>{{ page.title | default: site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+
+<body>
+    <header>
+        <h1>{{ page.heading | default: page.title | escape }}</h1>
+        {% if page.intro %}<p class="intro">{{ page.intro | escape }}</p>{% endif %}
+    </header>
+    {% comment %} Menu: every page with a title, sorted by "order" (pages without order go last, A to Z). Add "menu: false" to hide one. {% endcomment %}
+    {% assign ordered = site.html_pages | where_exp: "p", "p.order" | sort: "order" %}
+    {% assign unordered = site.html_pages | where_exp: "p", "p.order == nil" | where_exp: "p", "p.title" | sort: "title" %}
+    <nav aria-label="Main navigation">
+        {%- for p in ordered -%}{%- if p.menu != false -%}
+        <a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.menu | default: p.title | escape }}</a>
+        {%- endif -%}{%- endfor -%}
+        {%- for p in unordered -%}{%- if p.menu != false -%}
+        <a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.menu | default: p.title | escape }}</a>
+        {%- endif -%}{%- endfor -%}
+    </nav>
+    <main>
+{{ content }}
+    </main>
+    <footer>
+        <p>{{ site.footer | escape }}</p>
+    </footer>
+</body>
+
+</html>

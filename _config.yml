@@ -1,0 +1,14 @@
+# Site settings. GitHub Pages builds this site with Jekyll automatically.
+title: Accessibility & Technology Resources
+footer: Accessibility & Technology Resources
+
+# Every .html or .md page in the main folder uses the shared layout,
+# so a new page only needs a front-matter header (see README).
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
