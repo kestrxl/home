@@ -1,18 +1,18 @@
 /* kestrxl site. Dark theme first; light and high-contrast come later
    by adding [data-theme] blocks that override these variables. */
 :root {
-  --bg: #08060f;
-  --bg-side: #0d0a18;
-  --surface: #141024;
-  --surface-2: #1c1631;
-  --border: #2c2447;
-  --text: #ece8f6;
-  --muted: #a69cbf;
+  --bg: #0c0709;
+  --bg-side: #120a0e;
+  --surface: #1a1015;
+  --surface-2: #25161e;
+  --border: #3a2430;
+  --text: #f2e9ec;
+  --muted: #bba3ad;
   --heading: #ffffff;
-  --accent: #e879f9;      /* magenta: links, current page, focus */
-  --accent-ink: #1a0420;  /* text on accent */
-  --warm: #7c6cff;        /* electric blue-violet: second glow colour */
-  --focus: #f0abfc;
+  --accent: #f2557f;      /* berry red: links, current page, focus */
+  --accent-ink: #2a0610;  /* text on accent */
+  --warm: #c2185b;        /* deep berry: second glow colour */
+  --focus: #ff9db6;
   --radius: 12px;
   --side-w: 270px;
   color-scheme: dark;
@@ -25,8 +25,8 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   background:
-    radial-gradient(ellipse 70% 55% at 85% 0%, #7e22ce33, transparent 70%),
-    radial-gradient(ellipse 50% 45% at 25% 10%, #3b2fd826, transparent 70%),
+    radial-gradient(ellipse 70% 55% at 85% 0%, #9f123940, transparent 70%),
+    radial-gradient(ellipse 50% 45% at 25% 10%, #6d1a3a2e, transparent 70%),
     var(--bg);
   background-attachment: fixed;
   color: var(--text);
@@ -66,7 +66,7 @@ kbd {
 
 .sidebar {
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
-  background: #0d0a18e6;
+  background: #120a0ee6;
   border-right: 1px solid var(--border);
   padding: 1.25rem 1rem 2rem;
 }
@@ -75,8 +75,8 @@ kbd {
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--heading); font-weight: 750; font-size: 1.1rem; }
 .brand-mark {
   display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 10px;
-  background: radial-gradient(circle at 30% 25%, #f0abfc, #a21caf 55%, #3b2fd8);
-  color: #fff; font-size: 1.05rem; box-shadow: 0 0 18px -4px #d946ef; font-weight: 800; letter-spacing: .02em;
+  background: radial-gradient(circle at 30% 25%, #ff9db6, #be123c 55%, #6d1a3a);
+  color: #fff; font-size: 1.05rem; box-shadow: 0 0 18px -4px #f2557f; font-weight: 800; letter-spacing: .02em;
 }
 .menu-toggle { display: none; }
 
@@ -91,7 +91,7 @@ kbd {
 }
 .site-nav a:hover { background: var(--surface); }
 .site-nav a[aria-current="page"] {
-  background: linear-gradient(90deg, #c026d326, transparent); color: var(--heading); font-weight: 650;
+  background: linear-gradient(90deg, #e1305a26, transparent); color: var(--heading); font-weight: 650;
   border-left-color: var(--accent);
 }
 
@@ -128,7 +128,7 @@ section { margin-bottom: 2.25rem; }
 }
 .card > :last-child { margin-bottom: 0; }
 a.card { display: block; text-decoration: none; color: var(--text); transition: border-color .15s, transform .15s; }
-a.card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 28px -8px #c026d366; }
+a.card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 28px -8px #e1305a66; }
 a.card h3 { color: var(--accent); }
 
 ul, ol { padding-left: 1.25rem; margin: 0 0 .9rem; }
@@ -152,7 +152,7 @@ li::marker { color: var(--muted); }
 .note { color: var(--muted); font-size: .92rem; }
 .tag {
   display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
-  padding: .1rem .45rem; border-radius: 5px; background: #3a2e17; color: var(--warm); vertical-align: middle; margin-left: .35rem;
+  padding: .1rem .45rem; border-radius: 5px; background: #3d1322; color: var(--accent); vertical-align: middle; margin-left: .35rem;
 }
 
 details {
