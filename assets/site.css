@@ -1,18 +1,18 @@
 /* kestrxl site. Dark theme first; light and high-contrast come later
    by adding [data-theme] blocks that override these variables. */
 :root {
-  --bg: #0e1014;
-  --bg-side: #12151b;
-  --surface: #171b22;
-  --surface-2: #1e232c;
-  --border: #2a303b;
-  --text: #e7e9ee;
-  --muted: #9ba3b1;
+  --bg: #08060f;
+  --bg-side: #0d0a18;
+  --surface: #141024;
+  --surface-2: #1c1631;
+  --border: #2c2447;
+  --text: #ece8f6;
+  --muted: #a69cbf;
   --heading: #ffffff;
-  --accent: #6ee7c8;      /* mint: links, current page, focus */
-  --accent-ink: #062a22;  /* text on accent */
-  --warm: #f6c177;        /* small personal touches */
-  --focus: #6ee7c8;
+  --accent: #e879f9;      /* magenta: links, current page, focus */
+  --accent-ink: #1a0420;  /* text on accent */
+  --warm: #7c6cff;        /* electric blue-violet: second glow colour */
+  --focus: #f0abfc;
   --radius: 12px;
   --side-w: 270px;
   color-scheme: dark;
@@ -24,7 +24,11 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 70% 55% at 85% 0%, #7e22ce33, transparent 70%),
+    radial-gradient(ellipse 50% 45% at 25% 10%, #3b2fd826, transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
   color: var(--text);
   font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -62,7 +66,7 @@ kbd {
 
 .sidebar {
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
-  background: var(--bg-side);
+  background: #0d0a18e6;
   border-right: 1px solid var(--border);
   padding: 1.25rem 1rem 2rem;
 }
@@ -71,8 +75,8 @@ kbd {
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--heading); font-weight: 750; font-size: 1.1rem; }
 .brand-mark {
   display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 10px;
-  background: linear-gradient(135deg, var(--accent), var(--warm));
-  color: var(--accent-ink); font-size: .85rem; font-weight: 800; letter-spacing: .02em;
+  background: radial-gradient(circle at 30% 25%, #f0abfc, #a21caf 55%, #3b2fd8);
+  color: #fff; font-size: 1.05rem; box-shadow: 0 0 18px -4px #d946ef; font-weight: 800; letter-spacing: .02em;
 }
 .menu-toggle { display: none; }
 
@@ -87,7 +91,7 @@ kbd {
 }
 .site-nav a:hover { background: var(--surface); }
 .site-nav a[aria-current="page"] {
-  background: var(--surface-2); color: var(--heading); font-weight: 650;
+  background: linear-gradient(90deg, #c026d326, transparent); color: var(--heading); font-weight: 650;
   border-left-color: var(--accent);
 }
 
@@ -124,7 +128,7 @@ section { margin-bottom: 2.25rem; }
 }
 .card > :last-child { margin-bottom: 0; }
 a.card { display: block; text-decoration: none; color: var(--text); transition: border-color .15s, transform .15s; }
-a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+a.card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 28px -8px #c026d366; }
 a.card h3 { color: var(--accent); }
 
 ul, ol { padding-left: 1.25rem; margin: 0 0 .9rem; }
