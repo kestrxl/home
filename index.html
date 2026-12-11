@@ -1,41 +1,40 @@
 ---
-title: Quick Reference Guides
-menu: Quick Guides
-heading: Quick Reference Guides
-intro: Choose a category from the menu or browse the visual guides below.
+title: Home
+heading: Welcome to Jody's Corner
+intro: Tools, tips and references for accessible and efficient computing, collected from years of assistive technology work.
 order: 1
+filter: false
 ---
-<div class="grid">
-    <figure class="card">
-        <figcaption>Android Voice Access</figcaption><img src="media/Android%20Voice%20Access.png"
-            alt="Android Voice Access quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Apple Voice Control</figcaption><img src="media/Apple%20Voice%20Control.png"
-            alt="Apple Voice Control quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Chrome Keyboard Shortcuts</figcaption><img src="media/Chrome%20Keyboard%20Shortcuts.png"
-            alt="Chrome Keyboard Shortcuts quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Dragon Professional</figcaption><img src="media/Dragon%20Professional.png"
-            alt="Dragon Professional quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Outlook Keyboard Shortcuts</figcaption><img src="media/Outlook%20Keyboard%20Shortcuts.png"
-            alt="Outlook Keyboard Shortcuts quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Windows Keyboard Shortcuts</figcaption><img src="media/Windows%20Keyboard%20Shortcuts.png"
-            alt="Windows Keyboard Shortcuts quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Windows Voice Access</figcaption><img src="media/Windows%20Voice%20Access.png"
-            alt="Windows Voice Access quick reference guide">
-    </figure>
-    <figure class="card">
-        <figcaption>Zoom Keyboard Shortcuts</figcaption><img src="media/Zoom%20Keyboard%20Shortcuts.png"
-            alt="Zoom Keyboard Shortcuts quick reference guide">
-    </figure>
-</div>
+<section>
+    <div class="grid">
+        {% assign cards = site.html_pages | where_exp: "p", "p.order" | where_exp: "p", "p.url != '/'" | where_exp: "p", "p.menu != false" | sort: "order" %}
+        {% for p in cards %}
+        <a class="card" href="{{ p.url | relative_url }}">
+            <h3>{{ p.menu | default: p.title | escape }}</h3>
+            {% if p.intro %}<p class="note">{{ p.intro | escape }}</p>{% endif %}
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<section>
+    <h2>Handy everywhere</h2>
+    <ul class="chips">
+        <li><a href="https://word.new">Word.new</a></li>
+        <li><a href="https://excel.new">Excel.new</a></li>
+        <li><a href="https://powerpoint.new">PowerPoint.new</a></li>
+        <li><a href="https://docs.new">Docs.new</a></li>
+        <li><a href="https://sheets.new">Sheets.new</a></li>
+        <li><a href="https://slides.new">Slides.new</a></li>
+    </ul>
+    <p class="note">Type any of these into a browser address bar to start a blank document right away.</p>
+</section>
+
+<section>
+    <h2>Keyboard tips for this site</h2>
+    <ul>
+        <li>Press <kbd>/</kbd> on any page to jump to the filter box, then type to narrow the lists. <kbd>Esc</kbd> clears it.</li>
+        <li>The first <kbd>Tab</kbd> on a page offers "Skip to content".</li>
+        <li>Guide images open full size with <kbd>Enter</kbd> and close with <kbd>Esc</kbd>.</li>
+    </ul>
+</section>

@@ -1,0 +1,30 @@
+---
+title: GitHub Projects
+menu: My Projects
+group: Projects
+intro: My other projects on GitHub. This list updates itself whenever the site is rebuilt.
+order: 40
+---
+{% comment %}
+GitHub Pages fills site.github.public_repositories automatically when it builds the site.
+Forks and this site's own repository are left out. To hide another repo, add its name to
+hide_projects in _config.yml.
+{% endcomment %}
+{% assign hidden = site.hide_projects | default: "" %}
+{% assign repos = site.github.public_repositories | default: empty %}
+{% if repos.size > 0 %}{% assign repos = repos | where: "fork", false | sort: "pushed_at" | reverse %}{% endif %}
+{% assign shown = 0 %}
+<div class="grid">
+    {% for r in repos %}
+    {% if r.name == site.github.repository_name or hidden contains r.name %}{% continue %}{% endif %}
+    {% assign shown = shown | plus: 1 %}
+    <a class="card" href="{% if r.has_pages %}https://{{ site.github.owner_name | downcase }}.github.io/{{ r.name }}/{% else %}{{ r.html_url }}{% endif %}">
+        <h3>{{ r.name | replace: "-", " " | replace: "_", " " | escape }}</h3>
+        {% if r.description %}<p class="note">{{ r.description | escape }}</p>{% endif %}
+        <p class="note">{% if r.language %}{{ r.language }} · {% endif %}Updated {{ r.pushed_at | date: "%b %Y" }}</p>
+    </a>
+    {% endfor %}
+</div>
+{% if shown == 0 %}
+<p class="note">Projects appear here once GitHub builds the site. You can also browse them on <a href="https://github.com/kestrxl?tab=repositories">my GitHub profile</a>.</p>
+{% endif %}
