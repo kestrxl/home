@@ -1,236 +1,117 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="icon" type="image/png" href="media/favicon.png">
-    <title>Windows Tools</title>
-    <style>
-        * {
-            box-sizing: border-box
-        }
-
-        html {
-            scroll-behavior: smooth
-        }
-
-        body {
-            background: #121212;
-            color: #e4e4e7;
-            font-family: system-ui, -apple-system, sans-serif;
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 1.5rem 1rem 4rem;
-            line-height: 1.6
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 1.5rem
-        }
-
-        h1,
-        h2,
-        h3 {
-            color: #fff;
-            line-height: 1.25
-        }
-
-        h1 {
-            margin: .5rem 0
-        }
-
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: .5rem;
-            margin: 1.5rem 0 2.5rem
-        }
-
-        nav a {
-            background: #27272a;
-            color: #f4f4f5;
-            border: 1px solid #3f3f46;
-            border-radius: 999px;
-            padding: .5rem .8rem;
-            text-decoration: none
-        }
-
-        nav a[aria-current="page"] {
-            background: #2563eb;
-            border-color: #60a5fa
-        }
-
-        a {
-            color: #93c5fd
-        }
-
-        a:hover {
-            color: #dbeafe
-        }
-
-        a:focus {
-            outline: 3px solid #60a5fa;
-            outline-offset: 3px
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1rem
-        }
-
-        .card,
-        section {
-            background: #18181b;
-            border: 1px solid #34343a;
-            border-radius: 10px;
-            padding: 1rem;
-            margin-bottom: 1rem
-        }
-
-        .card h2,
-        .card h3 {
-            margin-top: 0
-        }
-
-        ul,
-        ol {
-            padding-left: 1.35rem
-        }
-
-        li+li {
-            margin-top: .35rem
-        }
-
-        figure {
-            margin: 0
-        }
-
-        figcaption {
-            font-weight: 650;
-            margin-bottom: .65rem
-        }
-
-        img {
-            width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 8px;
-            box-shadow: 0 4px 20px #0008
-        }
-
-        .intro,
-        .note {
-            color: #a1a1aa
-        }
-
-        details {
-            background: #202024;
-            border: 1px solid #3f3f46;
-            border-radius: 8px;
-            padding: .75rem 1rem;
-            margin: .75rem 0
-        }
-
-        summary {
-            cursor: pointer;
-            font-weight: 650;
-            color: #fff
-        }
-
-        footer {
-            text-align: center;
-            color: #a1a1aa;
-            margin-top: 2.5rem
-        }
-
-        @media(max-width:520px) {
-            body {
-                padding: .75rem
-            }
-
-            nav {
-                justify-content: flex-start
-            }
-
-            nav a {
-                flex: 1 1 45%;
-                text-align: center
-            }
-        }
-    </style>
-</head>
-
-<body>
-    <header>
-        <h1>Windows Tools</h1>
-        <p class="intro">PowerToys, accessibility utilities, display tools, and Windows productivity software.</p>
-    </header>
-    <nav aria-label="Main navigation"><a href="index.html">Quick Guides</a><a href="web-resources.html">Web
-            Resources</a><a href="windows-tools.html" aria-current="page">Windows Tools</a><a
-            href="macros-controls.html">Macros & Controls</a><a href="system-information.html">System Information</a><a
-            href="mac-resources.html">Mac Resources</a><a href="android.html">Android</a></nav>
-    <main>
-        <div class="grid">
-            <section>
-                <h2>Microsoft PowerToys</h2>
-                <ul>
-                    <li>Always on Top</li>
-                    <li>Awake</li>
-                    <li>FancyZones</li>
-                    <li>File Locksmith</li>
-                    <li>Image Resizer</li>
-                    <li>Keyboard Manager</li>
-                    <li>PowerRename</li>
-                    <li>PowerToys Run</li>
-                    <li>Quick Accent</li>
-                    <li>Text Extractor</li>
-                </ul>
-            </section>
-            <section>
-                <h2>Mouse Utilities</h2>
-                <ul>
-                    <li>Find My Mouse</li>
-                    <li>Mouse Crosshairs</li>
-                    <li>Mouse Highlighter</li>
-                    <li>Mouse Jump</li>
-                    <li>Mouse Without Borders</li>
-                </ul>
-            </section>
-            <section>
-                <h2>Other Windows tools</h2>
-                <ul>
-                    <li>Reading Strips</li>
-                    <li>Dell Display Manager</li>
-                    <li>ColorVeil</li>
-                    <li>Iris</li>
-                    <li>Ditto</li>
-                    <li>Windows Clipboard</li>
-                    <li>Visualizer</li>
-                    <li>Remote Mouse</li>
-                    <li>Unified Remote</li>
-                    <li>SteadyMouse</li>
-                    <li>SimpleTTS</li>
-                    <li>Text Blaze</li>
-                    <li>Phone Link with Live Captions and text capture</li>
-                    <li><a href="https://abilitare.com/pages/abili-toolbar">Abili Toolbar</a></li>
-                </ul>
-            </section>
-            <section>
-                <h2>Head-mounted displays</h2>
-                <ul>
-                    <li>Meta Quest with Virtual Desktop Streamer</li>
-                    <li>Rokid glasses</li>
-                </ul>
-            </section>
+---
+title: Windows
+group: Computers
+intro: PowerToys, everyday efficiency tips, and how to collect system information for support.
+order: 11
+---
+<section>
+    <h2>Windows PowerToys</h2>
+    <p class="note">Free from Microsoft. <a href="https://learn.microsoft.com/windows/powertoys/">PowerToys documentation</a></p>
+    <div class="grid">
+        <div class="card">
+            <h3>Windows and files</h3>
+            <ul>
+                <li>Always on Top</li>
+                <li>FancyZones</li>
+                <li>File Locksmith</li>
+                <li>Image Resizer</li>
+                <li>PowerRename</li>
+                <li>PowerToys Run</li>
+            </ul>
         </div>
-    </main>
-    <footer>
-        <p>Accessibility &amp; Technology Resources</p>
-    </footer>
-</body>
+        <div class="card">
+            <h3>Keyboard and text</h3>
+            <ul>
+                <li>Keyboard Manager</li>
+                <li>Quick Accent</li>
+                <li>Text Extractor</li>
+                <li>Awake</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Mouse</h3>
+            <ul>
+                <li>Mouse Utilities: Find My Mouse, Mouse Crosshairs, Mouse Highlighter, Mouse Jump</li>
+                <li>Mouse Without Borders</li>
+            </ul>
+        </div>
+    </div>
+</section>
 
-</html>
+<section>
+    <h2>Efficiency tips</h2>
+    <div class="grid wide">
+        <div class="card">
+            <h3>Windows</h3>
+            <ul>
+                <li>Snap windows with <kbd>Win</kbd> + arrow keys</li>
+                <li>Clipboard history with <kbd>Win</kbd> + <kbd>V</kbd></li>
+                <li>Paste as plain text with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> (most apps)</li>
+                <li>Focus mode to silence notifications</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Snipping Tool</h3>
+            <ul>
+                <li>Screenshot an area with <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></li>
+                <li>Copy text straight out of a screenshot with Text Actions</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Word</h3>
+            <ul>
+                <li>Use Styles for headings, then the Navigation Pane to jump around</li>
+                <li>Paste options: keep formatting, merge, or text only</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>File Explorer, Outlook and Teams</h3>
+            <ul>
+                <li>View and filter options to sort, group and find files faster</li>
+                <li>Show file extensions and the preview pane</li>
+                <li>Filter and view settings in Outlook and Teams to cut the noise</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Collecting system information for support</h2>
+    <div class="grid wide">
+        <div class="card">
+            <h3>Keyboard method</h3>
+            <ol>
+                <li>Press <kbd>Win</kbd> + <kbd>R</kbd>.</li>
+                <li>Type <strong>msinfo32</strong>, then press <kbd>Enter</kbd>.</li>
+                <li>Press <kbd>Ctrl</kbd> + <kbd>A</kbd>, then <kbd>Ctrl</kbd> + <kbd>C</kbd>.</li>
+                <li>Paste the information directly into an email.</li>
+            </ol>
+        </div>
+        <div class="card">
+            <h3>Mouse method</h3>
+            <ol>
+                <li>Open Start, then Settings.</li>
+                <li>Select System and open About.</li>
+                <li>Copy Device specifications and Windows specifications into the email.</li>
+                <li>Go to System, then Storage.</li>
+                <li>Include each drive's total size and available space.</li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Installing Windows</h2>
+    <ul class="links">
+        <li><a href="https://rufus.ie/">Rufus</a><span class="desc">Make a bootable USB installer from a Windows ISO.</span></li>
+        <li><a href="https://github.com/ntdevlabs/tiny11builder">tiny11</a><span class="desc">Build a slimmed-down Windows 11 image without the extra apps.</span></li>
+    </ul>
+</section>
+
+<section>
+    <h2>Phone Link</h2>
+    <ul>
+        <li>Live captions for phone calls through Phone Link</li>
+        <li>Copy text from phone photos with text capture in Phone Link</li>
+    </ul>
+</section>

@@ -1,0 +1,24 @@
+---
+title: Presentations
+group: Learning
+intro: Slide decks from talks and trainings. PDFs open in your browser; other formats download.
+order: 32
+---
+{% comment %}
+Automatic list: every PDF, PowerPoint or Keynote file in the "presentations" folder.
+The file name (without extension) becomes the title. Newest files first.
+{% endcomment %}
+{% assign decks = site.static_files | where_exp: "f", "f.path contains '/presentations/'" | where_exp: "f", "f.extname != '.md'" | sort: "modified_time" | reverse %}
+{% if decks.size > 0 %}
+<div class="grid">
+    {% for f in decks %}
+    {% assign ext = f.extname | remove: "." | upcase %}
+    <a class="card" href="{{ f.path | relative_url }}">
+        <h3>{{ f.basename | replace: "-", " " | replace: "_", " " | escape }}</h3>
+        <p class="note">{{ ext }}{% if ext != "PDF" %} · downloads{% endif %}</p>
+    </a>
+    {% endfor %}
+</div>
+{% else %}
+<p class="note">No presentations yet. Add PDF or PowerPoint files to the <code>presentations</code> folder and they will be listed here.</p>
+{% endif %}
