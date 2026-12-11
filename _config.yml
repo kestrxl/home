@@ -1,6 +1,9 @@
 # Site settings. GitHub Pages builds this site with Jekyll automatically.
 title: kestrxl
 tagline: Tools, tips and references for accessible computing
+# Site address. Leave baseurl empty because this is the main kestrxl.github.io site.
+url: https://kestrxl.github.io
+baseurl: ""
 footer: Tools listed here are ones I've found useful; I don't own or endorse them.
 
 # Every .html or .md page in the main folder uses the shared layout,
